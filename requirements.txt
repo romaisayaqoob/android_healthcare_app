@@ -1,0 +1,30 @@
+# Development Requirements
+# This is an Android project — dependencies are managed by Gradle (app/build.gradle.kts).
+# The entries below are the tools/accounts you need on your machine before opening the project.
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+Android Studio >= Hedgehog (2023.1.1)
+    https://developer.android.com/studio
+
+# ── SDK & Toolchain ───────────────────────────────────────────────────────────
+Android SDK Platform 36 (compile + target SDK)
+Android SDK Platform 24 (minimum SDK — needed for emulator testing)
+Java Development Kit (JDK) 11
+Android Build Tools (installed automatically by Android Studio)
+
+# ── Firebase (backend) ────────────────────────────────────────────────────────
+Firebase project with the following services enabled:
+  - Authentication  →  Email/Password provider
+  - Realtime Database
+
+google-services.json  (download from Firebase console, place at app/google-services.json)
+  ⚠  This file is NOT committed to the repo — each developer must get their own copy.
+
+# ── Gradle dependencies (auto-downloaded on first sync) ───────────────────────
+androidx.appcompat
+com.google.android.material
+androidx.constraintlayout
+androidx.recyclerview
+com.google.firebase:firebase-bom:33.5.1
+com.google.firebase:firebase-database-ktx:20.3.2
+com.google.firebase:firebase-auth-ktx:22.2.0
